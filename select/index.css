@@ -1,0 +1,70 @@
+html,
+body {
+	height: 100%;
+}
+body {
+	display: flex;
+	flex-direction: column;
+	margin: 0px;
+}
+body > header,
+body > footer {
+	flex-grow:   0;
+	flex-shrink: 0;
+}
+body > main {
+	flex-grow:   1;
+	flex-shrink: 1;
+}
+
+pre {
+	margin: 0px;
+}
+
+
+input,
+textarea {
+	background-color: inherit;
+}
+.pane,
+.line {
+	display: flex;
+}
+.pane {
+	flex-direction: column;
+}
+.line {
+	flex-direction: row;
+}
+.pane > .weight-0,
+.line > .weight-0 {
+	flex-grow:   0;
+	flex-shrink: 0;
+}
+.pane > .weight-1,
+.line > .weight-1 {
+	flex-grow:   1;
+	flex-shrink: 1;
+}
+
+.source-code,
+.search-code,
+.result-view,
+.result-list,
+.result-item {
+	border-style: solid;
+	border-width: 1px;
+}
+
+.nothing {
+	background-color: #00000000;
+}
+.success {
+	background-color: #00FF0022;
+}
+.warning {
+	background-color: #FFFF0022;
+}
+.failure {
+	background-color: #FF000022;
+}

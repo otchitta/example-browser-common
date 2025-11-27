@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- StructDefinations -->
+  <meta name="color-scheme" content="light dark" />
+  <!-- DesignDefinations -->
+  <link rel="stylesheet" href="index.css" />
+  <!-- ScriptDefinations -->
+  <script lang="text/javascript" src="index.js"></script>
+</head>
+<body>
+<header>
+  <span>This is a sample program for "querySelectorAll" in "javascript"</span>
+</header>
+<main class="pane">
+  <!-- SourceArea -->
+  <div class="weight-0 pane source-area">
+    <!-- SourceCode -->
+    <div class="line">
+      <div class="weight-0 source-name">要素構文:</div>
+      <textarea id="sourceCode" class="weight-1 source-code" style="resize: vertical; height: 5em;"></textarea>
+    </div>
+    <!-- SearchCode -->
+    <div class="line">
+      <div class="weight-0 search-name">検索情報:</div>
+      <input id="searchCode" class="weight-1 search-code" type="text" value=":scope &gt; .rule-1" />
+    </div>
+    <!-- InvokeNode -->
+    <button id="invokeNode">解析</button>
+  </div>
+  <!-- ResultArea -->
+  <div class="weight-1 line">
+    <div id="resultView" class="result-view" style="width: 50%;"></div>
+    <div id="resultList" class="result-list nothing" style="width: 50%;"></div>
+  </div>
+</main>
+<footer>
+  <span>Presented by Otchitta.</span>
+</footer>
+</body>
+</html>
